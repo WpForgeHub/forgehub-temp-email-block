@@ -1,0 +1,28 @@
+# Copyright (C) 2026 WPForgeHub
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: ForgeHub Temp Email & Fake User Blocker 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wpforgehub.com\n"
+"POT-Creation-Date: 2026-11-27 12:00:00+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-MO-DA HO:MI+ZONE\n"
+"Last-Translator: WPForgeHub <support@wpforgehub.com>\n"
+"Language-Team: WPForgeHub <support@wpforgehub.com>\n"
+
+msgid "Settings"
+msgstr ""
+
+msgid "Priority Support & Pro"
+msgstr ""
+
+msgid "Temp Email Blocker"
+msgstr ""
+
+msgid "ForgeHub Temp Email & Fake User Blocker"
+msgstr ""
+
+msgid "Save Settings"
+msgstr ""
