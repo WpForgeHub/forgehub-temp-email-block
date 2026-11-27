@@ -27,6 +27,14 @@ Stop fake user signups, spam accounts, and coupon abuse with 100% local disposab
 | Block Statistics, Top Domains & Recent Activity Log | — | Yes |
 | Priority Support | — | Yes |
 
+---
+
+## 📸 Admin Preview
+
+<p align="center">
+  <img src="assets/screenshot-1.png" alt="ForgeHub Temp Email & Fake User Blocker WordPress Admin Settings" width="100%" />
+</p>
+
 ## Installation
 
 1. Download the latest `forgehub-temp-email-block-free.zip` from [GitHub Releases](https://github.com/WpForgeHub/forgehub-temp-email-block/releases).
@@ -37,3 +45,11 @@ Stop fake user signups, spam accounts, and coupon abuse with 100% local disposab
 
 - Product Page & Pro: https://wpforgehub.com/product/temp-email-block/
 - Support: support@wpforgehub.com
+
+---
+
+## 🔗 Links & Resources
+
+- **Plugin Page:** [https://wpforgehub.com/product/temp-email-block/](https://wpforgehub.com/product/temp-email-block/)
+- **Documentation & Help:** [wpforgehub.com/docs](https://wpforgehub.com/docs/)
+- **More Free WordPress Plugins:** [wpforgehub.com](https://wpforgehub.com/#products)
